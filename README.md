@@ -74,9 +74,9 @@ This project analyzes a Netflix dataset to uncover insights about Movies and TV 
 ---
 
 ## 📸 Dashboard Preview
-
+<img width="1378" height="747" alt="Screenshot 2026-05-29 014928" src="https://github.com/user-attachments/assets/2c181266-1cf8-4d7f-91f4-247eedc253bc" />
+/>
 <img width="1373" height="750" alt="netflix_dashboardimg2" src="https://github.com/user-attachments/assets/a3d1eacf-0af5-4b8c-be0d-2ea54f848754" />
-
 <img width="1351" height="711" alt="netflix_dashboard" src="https://github.com/user-attachments/assets/b0ae3168-f873-489a-9319-d06c85fc625f" />
 
 
